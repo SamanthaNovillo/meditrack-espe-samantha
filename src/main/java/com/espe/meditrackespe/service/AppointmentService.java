@@ -1,4 +1,4 @@
-package com.example.meditrack.service;
+package com.espe.meditrackespe.service;
 
 import com.example.meditrack.model.Appointment;
 import org.springframework.stereotype.Service;

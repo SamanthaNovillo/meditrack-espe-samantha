@@ -1,4 +1,4 @@
-package com.example.meditrack;
+package com.espe.meditrackespe;
 
 import com.example.meditrack.model.Appointment;
 import org.junit.Assert;

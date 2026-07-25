@@ -1,4 +1,4 @@
-package com.example.meditrack.controller;
+package com.espe.meditrackespe.controller;
 
 import com.example.meditrack.model.Appointment;
 import com.example.meditrack.service.AppointmentService;
