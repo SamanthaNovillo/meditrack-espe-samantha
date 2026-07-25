@@ -4,7 +4,6 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 
-// Clase final para asegurar inmutabilidad total
 public final class Appointment {
     private final String id;
     private final String patientName;
@@ -17,7 +16,6 @@ public final class Appointment {
         this.patientName = patientName;
         this.specialty = specialty;
         this.costUsd = costUsd;
-        // Copia defensiva en el constructor
         this.notifyEmails = (notifyEmails != null) ? new ArrayList<>(notifyEmails) : new ArrayList<>();
     }
 
@@ -25,9 +23,7 @@ public final class Appointment {
     public String getPatientName() { return patientName; }
     public String getSpecialty() { return specialty; }
     public Double getCostUsd() { return costUsd; }
-
     public List<String> getNotifyEmails() {
-        // El getter devuelve una lista de solo lectura (copia defensiva)
         return Collections.unmodifiableList(notifyEmails);
     }
 }

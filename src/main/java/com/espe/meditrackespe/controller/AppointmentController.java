@@ -1,7 +1,7 @@
 package com.espe.meditrackespe.controller;
 
-import com.example.meditrack.model.Appointment;
-import com.example.meditrack.service.AppointmentService;
+import com.espe.meditrackespe.model.Appointment;
+import com.espe.meditrackespe.service.AppointmentService;
 import org.springframework.web.bind.annotation.*;
 import reactor.core.publisher.Flux;
 import reactor.core.publisher.Mono;
